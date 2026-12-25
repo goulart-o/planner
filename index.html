@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Meu Planner 2027</title>
+<meta name="description" content="Planner 2027: agenda, rotinas, estudos, leitura, metas e pomodoro. Tudo fica salvo só neste aparelho.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta name="theme-color" content="#0b0908">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Planner">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Spectral:ital,wght@1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<video id="wall" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" hidden></video>
+<canvas id="scene" aria-hidden="true"></canvas>
+<script src="fundo.js"></script>
+<div id="hello" role="status" hidden><div class="sky"><i class="orb"></i><i class="hz"></i></div><div class="hc"><p class="hg"></p><p class="hn"></p><p class="hd"></p><p class="hs"></p></div><p class="hk">Toque para entrar</p></div>
+<script src="hello.js"></script>
+<div id="shell">
+  <nav id="side" aria-label="Seções"></nav>
+  <main id="main" tabindex="-1">
+    <div id="note" role="status" hidden></div>
+    <div id="view"><p class="boot">Abrindo seu planner…</p></div>
+  </main>
+  <nav id="tabs" aria-label="Seções principais"></nav>
+</div>
+<button id="fab" data-a="new-task" aria-label="Nova tarefa"></button>
+<dialog id="dlg"></dialog>
+<div id="toasts" aria-live="polite"></div>
+<script src="icons.js"></script>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="scene.js"></script>
+<script src="app.js"></script>
+<script src="ano.js"></script>
+<script src="painel.js"></script>
+<script src="estudos.js"></script>
+<script src="plano.js"></script>
+<script src="leitura.js"></script>
+<script src="aparelho.js"></script>
+<script src="primeiro.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
